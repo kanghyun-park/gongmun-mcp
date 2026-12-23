@@ -90,4 +90,9 @@ gongmun-mcp/
 - 국립국어원 [다듬은 말](https://www.korean.go.kr/front/imprv/refineList.do?mn_id=158) (2026-12-01 수집)
 - 국립국어원 표준국어대사전 표제어 여부 (2026-12-01~02 조회)
 
+## AI 활용
+
+이 저장소의 코드와 문서를 작성할 때 Claude Code를 사용했습니다.
+문서 검수 결과는 LLM이 아니라 저장소에 있는 규칙 엔진이 만듭니다.
+
 2026 비 마이 에이전트(Be My Agent) 공모전 출품작입니다.
